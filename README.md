@@ -317,6 +317,111 @@ Proyecto actualmente en desarrollo y utilizado para continuar fortaleciendo cono
 
 <br>
 
+
+<!-- ===================================================== -->
+<!--                    PROYECTO 4                         -->
+<!-- ===================================================== -->
+
+<h3 align="center">🍣 ANGUILA SUSHI</h3>
+
+<h4 align="center">Plataforma Web de Pedidos y Administración</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESTADO-EN_PRODUCCIÓN-27AE60?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PROYECTO-REAL-0A66C2?style=for-the-badge">
+</p>
+
+<p align="center">
+  Plataforma web desarrollada para un restaurante real,
+  orientada a digitalizar su menú, facilitar la recepción de pedidos
+  y administrar promociones y disponibilidad de productos.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white">
+</p>
+
+<p align="center">
+  <b>Menú Digital · Carrito de Compras · Autenticación · Administración · Realtime</b>
+</p>
+
+<details>
+<summary><b>🔎 Ver detalles del proyecto</b></summary>
+
+<br>
+
+**🎯 Objetivo**
+
+Desarrollar una solución tecnológica para un negocio real,
+mejorando la experiencia de sus clientes y facilitando la
+administración de pedidos y promociones.
+
+**👤 Módulo de clientes**
+
+- Menú digital interactivo.
+- Navegación por categorías y subcategorías.
+- Buscador de productos.
+- Carrito de compras.
+- Cálculo automático de importes.
+- Aplicación de promociones y descuentos.
+- Pedidos para llevar y a domicilio.
+- Integración de pedidos mediante WhatsApp.
+- Captura de dirección y ubicación del cliente.
+- Diseño adaptable a dispositivos móviles.
+
+**⚙️ Panel administrativo**
+
+- Autenticación de administradores mediante Supabase.
+- Control de apertura y cierre del establecimiento.
+- Activación y desactivación de promociones.
+- Administración de disponibilidad de productos.
+- Actualización de información en tiempo real.
+- Persistencia de configuraciones en PostgreSQL.
+
+**🚀 Despliegue**
+
+- Publicación mediante GitHub Pages.
+- Configuración de dominio personalizado.
+- Integración con Supabase.
+- Configuración básica de SEO.
+- Integración con Google Maps.
+- Mantenimiento y mejoras continuas.
+
+**🧠 Qué demuestra este proyecto**
+
+Capacidad para analizar necesidades de un negocio,
+desarrollar soluciones de software, integrar servicios externos,
+implementar bases de datos y desplegar una aplicación web
+en un entorno real de producción.
+
+**✅ Estado actual**
+
+Plataforma publicada y utilizada por un restaurante real,
+con acceso público mediante un dominio propio.
+
+</details>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/LuisGarciaAbsalon/sushi-anguila-menu">
+    <img src="https://img.shields.io/badge/VER_CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
+  <a href="https://anguilasushi.com/">
+    <img src="https://img.shields.io/badge/VISITAR_SITIO_WEB-27AE60?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+</p>
+
+<br>
+
+---
+
 ---
 
 <p align="center">
